@@ -33,3 +33,14 @@ Task Master is a web-based task managment application that helps users organize 
 10. Arrange tasks according to their due dates using the sorting options.
 
 ## Screenshots
+### Dashboard
+![Dashboard](screenshots/dashboard.png)
+
+### Add New Task
+![Add New Task](screenshots/modal.png)
+
+### Task Sorting
+![Task Sorting](screenshots/sorting.png)
+
+### Completed Tasks
+![Completed Tasks](screenshots/completedTasks.png)
